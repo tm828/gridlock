@@ -9,6 +9,8 @@ stored locally under an anonymous player id.
 
 Built with **React 19 + TypeScript + Tailwind CSS v4 + Vite 7**, with a framework-free game core.
 
+**Live:** https://tm828.github.io/gridlock/ · **Source:** https://github.com/tm828/gridlock
+
 ---
 
 ## Quick start
@@ -50,7 +52,8 @@ production build on every push to `main`, then publishes `dist/` as a Pages depl
 Vite uses a relative base (`base: './'`) and the app routes via URL hashes, the build works from
 any repository sub-path (`https://<you>.github.io/gridlock/`) with no extra configuration.
 
-One-time setup (the local repo is already initialised and committed on `main`):
+This repo is already live at **https://tm828.github.io/gridlock/** — the steps below are the
+one-time setup that was used and the recipe for deploying a fork elsewhere.
 
 1. Create a new **public** empty repository on GitHub (for example `gridlock`) — do not add a
    README, licence or `.gitignore`.
