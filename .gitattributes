@@ -1,0 +1,10 @@
+# Normalise line endings in the repository; check out LF everywhere (incl. Windows CI shells).
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
